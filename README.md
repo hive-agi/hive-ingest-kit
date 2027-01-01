@@ -1,5 +1,14 @@
 # hive-ingest-kit
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-ingest-kit.svg)](https://clojars.org/io.github.hive-agi/hive-ingest-kit)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-ingest-kit)](https://cljdoc.org/d/io.github.hive-agi/hive-ingest-kit/CURRENT)
+[![release](https://github.com/hive-agi/hive-ingest-kit/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-ingest-kit/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Shared helpers for corpus providers written against
 [`hive-spi.ingest`](https://github.com/hive-agi/hive-spi). The kit depends on
 the SPI and on [`hive-html`](https://github.com/hive-agi/hive-html); it never
